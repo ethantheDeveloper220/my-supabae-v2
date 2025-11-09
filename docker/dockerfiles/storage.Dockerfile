@@ -1,0 +1,1 @@
+FROM supabase/storage-api:v1.28.2
